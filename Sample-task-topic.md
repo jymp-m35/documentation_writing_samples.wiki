@@ -6,6 +6,7 @@ A gate pass is an itemized record of cargo lots that will be picked up or droppe
 
 
 ## Add a gate pass to a service request
+
 After you nominate a cargo lot to a service request, you can add a gate pass for the cargo lot in the request.
 
 To add a gate pass to a service request:
