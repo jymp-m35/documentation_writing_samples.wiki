@@ -15,7 +15,7 @@ To add a gate pass to a service request:
 # Search the service request to which you want to add a gate pass. Then, click View.
 # Go to the Gate Pass section and then click Add.
 # Specify if the cargo lot is self-driven. If self-driven, select Y. Else, select N.
-bq.Self-driven cargo lots are RORO cargoes that are not attached to any transport platforms.
+NOTE: Self-driven cargo lots are RORO cargoes that are not attached to any transport platforms.
 # Enter the basic gate pass details in the following fields:
 # In the XXXX, enter the quantity of cargo lot you want to assign to the truck carrier.
 # In the XXXX, select one of the following options:
