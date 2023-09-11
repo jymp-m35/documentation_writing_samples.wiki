@@ -1,8 +1,8 @@
 h1. Total Day
 
-A container may need to be stored in the yard before it can be loaded to a vessel or delivered to its consignee. A stored reefer container, especially when full, will need to be plugged into electricity to remain at the required temperature. When billing the customers for these services, a container is charged based on the number of days a storage or reefer electricity service is provided.
+A container may need to be stored in the yard before it can be loaded to a vessel or delivered to its consignee. A stored reefer container, especially when full, will need to be plugged into electricity to remain at the required temperature. When billing a customer for these services, a container is charged based on the number of days a storage or reefer electricity service is provided.
 
-In TOS+, the number of days charged to a storage or reefer electricity service is called Total Day. Depending on your system configuration, Total Day is calculated on a daily or 24-hour basis. To know the basis of calculation for Total Day in your system, contact your system admin.
+In TOS+, the number of days charged to a storage or reefer electricity service is called Total Day. Depending on your system configuration, Total Day is calculated on a daily or 24-hour basis. To know the defined Total Day configuration in your system, contact your system admin.
 
 For example, consider a container stored in the yard on January 15, 2023 at 08:00 and pulled out from the yard on January 16, 2023 at 07:00. In the system, the storage date and time are recorded as Start Date, whereas the pull-out date and time are recorded as End Date:
 
@@ -15,7 +15,7 @@ If Total Day is calculated on a daily basis, the value is counted based on the c
 16/01/2023 = 1 day
 Total Day = 2 days
 
-If Total Day is calculated on a 24-hour basis, the value is counted based on 24-hour periods. Any period of hours less than the 24-hour interval is rounded up to 1 day. In the same example, Total Day is 1 day based on the following calculation:
+If Total Day is calculated on a 24-hour basis, the value is counted based on 24-hour intervals. An interval of less than 24 hours is rounded up to 1 day. In the same given example, Total Day is 1 day based on the following calculation:
 
 15/01/2023 08:00 to 16/01/2023 07:00 = 23 hours → 1 day
 Total Day = 1 day
