@@ -1,8 +1,8 @@
 h1. Total Day
 
-A container may need to be stored in the yard before it can be loaded to a vessel or delivered to its consignee. A stored reefer container, especially when full, will need to be plugged into electricity to remain at the required temperature. When billing a customer for these services, a container is charged based on the number of days a storage or reefer electricity service is provided.
+A container may need to be stored in the yard before it can be loaded to a vessel or delivered to its consignee. A stored reefer container, especially when full, will need to be connected to electricity to remain at the required temperature. When billing a customer for these services, a container is charged based on the number of days spent at storage or days connected to electricity.
 
-In TOS+, the number of days charged to a storage or reefer electricity service is called Total Day. Depending on your system configuration, Total Day is calculated on a daily or 24-hour basis. To know the defined Total Day configuration in your system, contact your system admin.
+In TOS+, the number of days charged for a storage or reefer electricity service is called Total Day. Depending on your system configuration, Total Day is calculated on a daily or 24-hour basis. To know the Total Day configuration in your system, contact your system admin.
 
 For example, consider a container stored in the yard on January 15, 2023 at 08:00 and pulled out from the yard on January 16, 2023 at 07:00. In the system, the storage date and time are recorded as Start Date, whereas the pull-out date and time are recorded as End Date:
 
