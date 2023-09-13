@@ -37,14 +37,14 @@ To create a stuffing request:
 
 NOTE: Before you click *Next*, make sure to enter the correct key details. Once you go to the next page, you can no longer return to make corrections.
 
-# Enter the additional request details in the following fields:
+. Enter the additional request details in the following fields:
 | *Field* | *Description* |
 | *Invoice Option* | The invoice type of the stuffing request based on the payment method. If the invoice will be paid on the spot, select Prepaid. If the invoice will be paid at planned billing cycles, select Postpaid. |
-# In the *Container Information* section, enter the quantity of the assigned container in the *Request Count* column.
-# Fetch the records of the cargo assigned to the stuffing request:
-## In the *Cargo Pickup Details* section, click *Action > Get Cargo Detail*.
-## Click *Search By*, and then select *Generic Description*.
-## Enter the description of the cargoes you want to nominate, and then click *Confirm*.
+. In the *Container Information* section, enter the quantity of the assigned container in the *Request Count* column.
+. Fetch the records of the cargo assigned to the stuffing request:
+.. In the *Cargo Pickup Details* section, click *Action > Get Cargo Detail*.
+.. Click *Search By*, and then select *Generic Description*.
+.. Enter the description of the cargoes you want to nominate, and then click *Confirm*.
 
 
 
