@@ -30,7 +30,7 @@ To create a stuffing request:
 # Enter the key request details in the following fields. Then, click *Next*.
 
 | *Field* | *Description* | 
-| *Customer* | The name of customer who requested the stuffing service | 
+| *Customer* | The name of customer who requested the stuffing service |
 | *Receive By / Nbr* | The booking or container number assigned to the stuffing request. If you only need to assign one container to the request, select Container and enter the container number. If you need to assign multiple containers from one booking, select Booking and enter the booking number |
 | *Booking Operator* | The declared line operator in the associated liner booking. |
 | *Vessel Visit* | The vessel visit associated with the liner booking. This field only appears when Receive By is set to Booking |
