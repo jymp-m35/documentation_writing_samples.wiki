@@ -22,17 +22,21 @@ Before you create a stuffing request, make sure of the following:
 h2. Procedure
 
 To create a stuffing request:
+
 # Go to *GC/CFS > Request*.
 # Click *Create Request*.
 # Select *Stuffing* as the request type.
 # Select *Export* as the request purpose.
 # Enter the key request details in the following fields. Then, click *Next*.
+
 | *Field* | *Description* | 
 | *Customer* | The name of customer who requested the stuffing service  | 
 | *Receive By / Nbr* | The booking or container number assigned to the stuffing request. If you only need to assign one container to the request, select Container and enter the container number. If you need to assign multiple containers from one booking, select Booking and enter the booking number |
 | *Booking Operator* | The declared line operator in the associated liner booking. |
 | *Vessel Visit* | The vessel visit associated with the liner booking. This field only appears when Receive By is set to Booking |
+
 NOTE: Before you click *Next*, make sure to enter the correct key details. Once you go to the next page, you can no longer return to make corrections.
+
 # Enter the additional request details in the following fields:
 | *Field* | *Description* |
 | *Invoice Option* | The invoice type of the stuffing request based on the payment method. If the invoice will be paid on the spot, select Prepaid. If the invoice will be paid at planned billing cycles, select Postpaid. |
