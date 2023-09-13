@@ -23,11 +23,11 @@ h2. Procedure
 
 To create a stuffing request:
 
-# Go to *GC/CFS > Request*.
-# Click *Create Request*.
-# Select *Stuffing* as the request type.
-# Select *Export* as the request purpose.
-# Enter the key request details in the following fields. Then, click *Next*.
+. Go to *GC/CFS > Request*.
+. Click *Create Request*.
+. Select *Stuffing* as the request type.
+. Select *Export* as the request purpose.
+. Enter the key request details in the following fields. Then, click *Next*.
 
 | *Field* | *Description* |
 | *Customer* | The name of customer who requested the stuffing service |
