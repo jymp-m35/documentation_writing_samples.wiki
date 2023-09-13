@@ -28,23 +28,19 @@ To create a stuffing request:
 . Select *Stuffing* as the request type.
 . Select *Export* as the request purpose.
 . Enter the key request details in the following fields. Then, click *Next*.
-[cols="1,1"]
-|===
+
+|==
 |Field |Description
 
-|*Customer*
-|Name of the customer who requested the stuffing service.
+|*Customer |Name of the customer who requested the stuffing service.
 
-|*Receive By / Nbr*
-|The booking or container number assigned to the stuffing request
+|*Receive By / Nbr* |The booking or container number assigned to the stuffing request
 
-|*Booking Operator*
-|The declared line operator in the associated liner booking.
+|*Booking Operator* |The declared line operator in the associated liner booking.
 
-|*Vessel Visit*
-|The vessel visit associated with the liner booking. This field only appears when *Receive By* is set to Booking.
+|*Vessel Visit* |The vessel visit associated with the liner booking. This field only appears when *Receive By* is set to Booking.
 
-|===
+|==
 
 NOTE: Before you click *Next*, make sure to enter the correct key details. Once you go to the next page, you can no longer return to make corrections.
 
