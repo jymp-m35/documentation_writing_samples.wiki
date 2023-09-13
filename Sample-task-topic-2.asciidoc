@@ -40,6 +40,7 @@ NOTE: Before you click *Next*, make sure to enter the correct key details. Once 
 . Enter the additional request details in the following fields:
 | *Field* | *Description* |
 | *Invoice Option* | The invoice type of the stuffing request based on the payment method. If the invoice will be paid on the spot, select Prepaid. If the invoice will be paid at planned billing cycles, select Postpaid. |
+
 . In the *Container Information* section, enter the quantity of the assigned container in the *Request Count* column.
 . Fetch the records of the cargo assigned to the stuffing request:
 .. In the *Cargo Pickup Details* section, click *Action > Get Cargo Detail*.
