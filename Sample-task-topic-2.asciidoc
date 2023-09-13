@@ -43,7 +43,7 @@ NOTE: Before you click *Next*, make sure to enter the correct key details. Once 
 
 . In the *Container Information* section, enter the quantity of the assigned container in the *Request Count* column.
 . Fetch the records of the cargo assigned to the stuffing request:
-[lower-alpha]
+[loweralpha]
 .. In the *Cargo Pickup Details* section, click *Action > Get Cargo Detail*.
 .. Click *Search By*, and then select *Generic Description*.
 .. Enter the description of the cargoes you want to nominate, and then click *Confirm*.
