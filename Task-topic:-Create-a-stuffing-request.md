@@ -50,15 +50,15 @@ To create a stuffing request:
    | **Remarks** | Any additional or relevant details about the stuffing request.|
 
 1. In the **Container Information** section, enter the quantity of the assigned container in the **Request Count** column.
-1. Fetch the records of the cargo assigned to the stuffing request:
+1. Fetch the details of the assigned cargo:
 
    a. In the **Cargo Pickup Details** section, click **Action > Get Cargo Detail**.
 
    b. Click **Search By**, and then select **Generic Description**.
 
-   c. Enter the description of the cargoes you want to nominate, and then click **Confirm**.
+   c. Enter the cargo description, and then click **Confirm**.
 
-   d. Enter the quantity of cargo for stuffing in the **Stuffing Quantity** column.
+   d. Enter the assigned cargo quantity in the **Stuffing Quantity** column.
 
 1. (Optional) In the **Additional Services** section, enter one or more additional services required to complete the stuffing operation.
    > You can enter an additional service after you save the stuffing request. For more information, see _Enter an additional service to a service request_.
