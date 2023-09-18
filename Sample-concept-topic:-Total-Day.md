@@ -32,9 +32,9 @@ If Total Day is calculated on a 24-hour basis, the value is counted based on 24-
 
 If End Date is 16/01/2023 09:00 instead of 16/01/2023 07:00, Total Day is 2 days based on the following calculation:
 
-> 15/01/2023 08:00 to 16/01/2023 07:59 = 24 hours → 1 day
+> 15/01/2023 08:00 to 16/01/2023 08:00 = 24 hours → 1 day
 
-> 16/01/2023 08:00 to 16/01/2023 09:00 = 1 hour → 1 day
+> 16/01/2023 08:01 to 16/01/2023 09:00 = 1 hour → 1 day
 
 > Total Day = 2 days
 
