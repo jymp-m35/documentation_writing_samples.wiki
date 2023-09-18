@@ -43,7 +43,7 @@ To create a stuffing request:
    | **Invoice Option** | Payment method used to settle the billing invoice for the stuffing request. |
    | **CHE Option** | Type of cargo handling equipment (CHE) used for the stuffing operation. |
    | **Request Date** | Date when the customer requested the stuffing request. By default, the request date is set to the current date. |
-   | **Deadline** | Date when the customer wants to complete the stuffing request. By default, the deadline is set to the current date.|
+   | **Deadline** | Date when the customer wanted to complete the stuffing request. By default, the deadline is set to the current date.|
    | **Contact Person** | Name of the person to contact on behalf of the customer. |
    | **Contact Number** | Contact number of the contact person. |
    | **Email** | Email address of the contact person. |
