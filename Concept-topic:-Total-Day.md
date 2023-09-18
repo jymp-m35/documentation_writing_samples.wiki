@@ -12,7 +12,7 @@ For example, consider a container stored in the yard on January 15, 2023 at 08:0
 
 > End Date: 16/01/2023 07:00
 
-## Total Day: daily basis
+## Total Day: daily basis calculation
 
 If Total Day is calculated on a daily basis, the value is counted based on the calendar days. In the given example, Total Day is 2 days based on the following calculation:
 
@@ -22,7 +22,7 @@ If Total Day is calculated on a daily basis, the value is counted based on the c
 
 > Total Day = 2 days
 
-## Total Day: 24-hour basis
+## Total Day: 24-hour basis calculation
 
 If Total Day is calculated on a 24-hour basis, the value is counted based on 24-hour intervals. An interval of less than 24 hours is rounded up to 1 day. In the same given example, Total Day is 1 day based on the following calculation:
 
