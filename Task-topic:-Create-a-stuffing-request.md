@@ -60,8 +60,8 @@ To create a stuffing request:
 
    d. Enter the quantity of cargo for stuffing in the **Stuffing Quantity** column.
 
-1. (Optional) In the **Additional Services** section, assign an additional service required to complete the stuffing operation.
-   > You can assign an additional service after you save the stuffing request. For more information, see _Assign an additional service to a service request_.
+1. (Optional) In the **Additional Services** section, enter an additional service required to complete the stuffing operation.
+   > You can enter an additional service after you save the stuffing request. For more information, see _Enter an additional service to a service request_.
 1. Click **Save**.
 
 The **Service Request** view page appears, showing the details of the created stuffing request. The stuffing request is assigned a unique service request (SSR) number and set with the default request status Created.
