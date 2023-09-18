@@ -1,1 +1,1 @@
-Welcome to my portfolio.
+Welcome to my portfolio. The sample topics shown in this Wiki are based on my actual work. Some details are redacted, such as screenshots, to avoid violating copyright.
