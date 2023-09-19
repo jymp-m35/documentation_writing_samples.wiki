@@ -17,14 +17,10 @@ To update container details instantaneously, your organization wants the system 
 
 You can use the built-in CNTR_UPDATE event to initiate a series of automatic actions when a container shipping status is updated to TS. The sequence of actions is as follows:
 
-1. The system triggers CNTR_UPDATE event and initiates an execute-code event action named RUN CNTR UPDATE CODE.
+1. The system triggers CNTR_UPDATE event and initiates an execute code event action named RUN CNTR UPDATE CODE.
 1. The RUN CNTR UPDATE CODE event action executes an event handler code extension named CNTR_UPDATE_CODE, which is used to fetch the FeederDeepsea Flag value based on the vessel visit Berth Type.
 1. To fetch the vessel visit Berth Type, the system executes a code library code extension named COMMON_GET_CODE.
 1. To update the FeederDeepsea Flag value based on the vessel visit Berth Type, the system executes a code library code extension named COMMON_UPDATE_CODE.
-
-The following diagram illustrates the general sequence of actions used for updating FeederDeepsea Flag when a container shipping status is updated to TS.
-
-![Flow chart.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8fac7d65-14f5-451e-822c-cce30d16c8ca/40ff09a5-a9b9-4dbe-85a2-45f5ccc1e672/Flow_chart.png)
 
 To implement this solution, you need to create COMMON_GET_CODE, followed by the COMMON_UPDATE_CODE, and then CNTR_UPDATE_CODE. Lastly, you need to add RUN CNTR UPDATE CODE to CNTR_UPDATE. Follow this sequence because a previous item is an input to the next item. The following topics describe how to create and configure the code extensions and event action.
 
