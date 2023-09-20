@@ -4,7 +4,7 @@ This topic describes the guidelines on how to customize the system to update a c
 
 ## Scenario
 
-Your organization configured the user-defined field **userDefinedCode7** as a container attribute and named it FeederDeepsea Flag. When a container is saved in the inventory data, this attribute is updated by a user to indicate whether the container is assigned to a feeder (F) or deep-sea (D) vessel visit. For a container, the FeederDeepsea Flag value is based on the vessel visit Berth Type:
+Your organization configured the user-defined field **userDefinedCode7** as a container attribute and named it FeederDeepsea Flag. When a container is saved in the inventory database, this attribute is updated by a user to indicate whether the container is assigned to a feeder (F) or deep-sea (D) vessel visit. For a container, the FeederDeepsea Flag value is based on the vessel visit Berth Type:
 
 * If Berth Type is Lighter or Domestic, the user updates FeederDeepsea Flag to F.
 * If Berth Type is International, the user updates FeederDeepsea Flag to D.
